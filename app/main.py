@@ -394,7 +394,9 @@ def llms_txt():
     """A plain-text guide to the site for AI assistants (the llms.txt convention)."""
     u = config.SITE_URL
     lines = [f"# {config.SITE_NAME} by {PROFILE['name']}", "",
-             f"> {PROFILE['name']} is a marketing strategist for startups based in India. {config.SITE_NAME} ({u}/resume) "
+             f"> {PROFILE['name']} is the founder of Furrytail, a natural pet-care brand sold B2C and D2C (since Dec 2025), "
+             "after 18+ years in B2B marketing. He also helps startups with marketing, and helps students and working "
+             f"professionals with career counselling, resumes and LinkedIn, based in India. {config.SITE_NAME} ({u}/resume) "
              "writes job-tailored, ATS-friendly resumes and cover letters from a customer's own existing resumes, "
              "checking every line against their real experience. It also offers LinkedIn makeovers, interview, outreach and "
              "salary negotiation packs, free tools for professionals over 35, 1:1 Claude AI coaching, career calls and "
