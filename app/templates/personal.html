@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ me.name }} | Marketing strategist for startups in India</title>
+  <title>{{ me.name }} | Founder of Furrytail, startup marketer and career coach</title>
   <meta name="description" content="{{ me.tagline }}">
-  <meta property="og:title" content="{{ me.name }}">
+  <meta property="og:title" content="{{ me.name }} | Founder of Furrytail">
   <meta property="og:description" content="{{ me.tagline }}">
   {% include "_seo.html" %}
   <script type="application/ld+json">
@@ -15,12 +15,13 @@
     "name": me.name,
     "url": cfg.SITE_URL ~ "/",
     "image": cfg.SITE_URL ~ me.photo,
-    "jobTitle": me.headline,
+    "jobTitle": "Founder, Furrytail",
+    "worksFor": {"@type": "Organization", "name": "Furrytail", "description": "Natural-origin pet-care brand for dogs and cats, sold B2C and D2C"},
     "description": me.tagline,
     "email": "mailto:" ~ me.email,
     "address": {"@type": "PostalAddress", "addressLocality": "Gurugram", "addressRegion": "Haryana", "addressCountry": "IN"},
     "alumniOf": ["Malaviya National Institute of Technology, Jaipur", "Symbiosis Institute of International Business", "Indian Institute of Management Lucknow"],
-    "knowsAbout": ["Marketing strategy", "Brand identity", "Performance marketing", "Digital marketing", "E-commerce", "Go-to-market strategy", "Website building", "Packaging design"],
+    "knowsAbout": ["D2C brand building", "Pet care", "Career counselling", "Resume writing", "LinkedIn profiles", "Marketing strategy", "Brand identity", "Performance marketing", "Digital marketing", "E-commerce", "Go-to-market strategy", "Website building", "Packaging design"],
     "sameAs": [me.linkedin, me.instagram]
   } | tojson }}
   </script>
@@ -59,7 +60,7 @@
         <a class="btn big" href="{{ cfg.CALL_BOOKING_URL or '#contact' }}"{% if cfg.CALL_BOOKING_URL %} target="_blank" rel="noopener"{% endif %}>Book a free consultation</a>
         <a class="btn big light" href="#services">What I do</a>
       </div>
-      <a class="p-seeker" href="/resume"><span>Job hunting?</span> I market people too. {% if cfg.FREE_TRIAL %}Your first resume is free{% else %}See the resume service{% endif %} →</a>
+      <a class="p-seeker" href="#resume-service"><span>Student or job hunting?</span> Career counselling, resumes and LinkedIn help. {% if cfg.FREE_TRIAL %}Your first resume is free{% else %}See how I help{% endif %} →</a>
       <p class="p-proof">🏅 LinkedIn Top Voice, B2B Marketing 2023</p>
       <div class="p-social">
         <a href="{{ me.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">
@@ -180,15 +181,17 @@
 <section class="p-service" id="resume-service">
   <div class="wrap">
     <div>
-      <p class="p-kicker light">{{ cfg.SITE_NAME }}</p>
-      <h2>Applying for a new role? Let me help you put your best resume forward.</h2>
+      <p class="p-kicker light">Career help · {{ cfg.SITE_NAME }}</p>
+      <h2>Students and working professionals: let me help you take your next career step.</h2>
+      <p>Career counselling on your next move, a resume that gets shortlisted, a LinkedIn profile recruiters find, and preparation for the interview.</p>
       <p>Upload up to {{ cfg.MAX_RESUMES }} of your existing resumes and the job description. You get a resume tailored to that job, built only from your real experience, as an editable Word file and a PDF.</p>
       <ul class="checks light">
         <li>Tailored to the exact job description</li>
         <li>Clean, ATS-friendly format</li>
         <li>Ready in minutes, editable for {{ cfg.EDIT_WINDOW_DAYS }} days</li>
         <li>Also: a LinkedIn profile makeover that gets you found by recruiters (Rs {{ cfg.PRICE_LINKEDIN }})</li>
-        <li>Interview prep, outreach messages, salary negotiation scripts and <a href="/book/call">1:1 career calls</a>: <a href="/services">see all services</a></li>
+        <li><a href="/book/call">1:1 career counselling call</a> on your next move, a job switch or your first job</li>
+        <li>Interview prep, outreach messages and salary negotiation scripts: <a href="/services">see all services</a></li>
       </ul>
       <div class="p-actions">
         <a class="btn big gold" href="/build">{% if cfg.FREE_TRIAL %}Build my first resume free{% else %}Build my resume for Rs {{ cfg.PRICE_RUPEES }}{% endif %}</a>
@@ -212,7 +215,7 @@
 <section class="block" id="contact">
   <div class="wrap narrow" style="text-align:center">
     <h2 class="p-h2" style="text-align:center">Let's connect</h2>
-    <p style="color:var(--muted);font-size:17px">Building a startup or launching a brand? Tell me where you are, and we'll set up a free 30-minute call to map your marketing engine.</p>
+    <p style="color:var(--muted);font-size:17px">Building a startup or launching a brand? Tell me where you are, and we'll set up a free 30-minute call to map your marketing engine. Working on your career? <a href="/book/call">Book a career counselling call</a> or <a href="/build">{% if cfg.FREE_TRIAL %}build your first resume free{% else %}build your resume{% endif %}</a>.</p>
     <div class="p-contact">
       {% if cfg.CALL_BOOKING_URL %}<a class="btn big" href="{{ cfg.CALL_BOOKING_URL }}" target="_blank" rel="noopener">Pick a time for a free call</a>{% endif %}
       <a class="btn big{% if cfg.CALL_BOOKING_URL %} light{% endif %}" href="mailto:{{ me.email }}?subject=Marketing%20consultation">Email {{ me.email }}</a>
